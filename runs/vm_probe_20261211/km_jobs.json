@@ -1,0 +1,110 @@
+{
+ "out_dir": "/media/raghav/HardDrive1/HITCH/runs/vm_probe_20261211/km",
+ "steps": 50,
+ "jobs": [
+  {
+   "name": "P01_px_center_J0.25__s42",
+   "seed": 42,
+   "controlnet_weight": 0.5,
+   "image": "/media/raghav/HardDrive1/HITCH/runs/vm_probe_20261211/start.png",
+   "mask": "/media/raghav/HardDrive1/HITCH/runs/vm_probe_20261211/km_masks/P01_px_center_J0.25.mp4",
+   "prompt": "A small blue box with a yellow top sits on a wooden table. The box is pushed and slides across the smooth wooden tabletop, then comes to rest. The camera is static and looks down at the table from above at an angle. Soft indoor lighting, realistic, high detail."
+  },
+  {
+   "name": "P02_px_center_J0.40__s42",
+   "seed": 42,
+   "controlnet_weight": 0.5,
+   "image": "/media/raghav/HardDrive1/HITCH/runs/vm_probe_20261211/start.png",
+   "mask": "/media/raghav/HardDrive1/HITCH/runs/vm_probe_20261211/km_masks/P02_px_center_J0.40.mp4",
+   "prompt": "A small blue box with a yellow top sits on a wooden table. The box is pushed and slides across the smooth wooden tabletop, then comes to rest. The camera is static and looks down at the table from above at an angle. Soft indoor lighting, realistic, high detail."
+  },
+  {
+   "name": "P02_px_center_J0.40__s7",
+   "seed": 7,
+   "controlnet_weight": 0.5,
+   "image": "/media/raghav/HardDrive1/HITCH/runs/vm_probe_20261211/start.png",
+   "mask": "/media/raghav/HardDrive1/HITCH/runs/vm_probe_20261211/km_masks/P02_px_center_J0.40.mp4",
+   "prompt": "A small blue box with a yellow top sits on a wooden table. The box is pushed and slides across the smooth wooden tabletop, then comes to rest. The camera is static and looks down at the table from above at an angle. Soft indoor lighting, realistic, high detail."
+  },
+  {
+   "name": "P02_px_center_J0.40__s42__noforce",
+   "seed": 42,
+   "controlnet_weight": 0.0,
+   "image": "/media/raghav/HardDrive1/HITCH/runs/vm_probe_20261211/start.png",
+   "mask": "/media/raghav/HardDrive1/HITCH/runs/vm_probe_20261211/km_masks/P02_px_center_J0.40.mp4",
+   "prompt": "A small blue box with a yellow top sits on a wooden table. The box is pushed and slides across the smooth wooden tabletop, then comes to rest. The camera is static and looks down at the table from above at an angle. Soft indoor lighting, realistic, high detail."
+  },
+  {
+   "name": "P03_px_center_J0.55__s42",
+   "seed": 42,
+   "controlnet_weight": 0.5,
+   "image": "/media/raghav/HardDrive1/HITCH/runs/vm_probe_20261211/start.png",
+   "mask": "/media/raghav/HardDrive1/HITCH/runs/vm_probe_20261211/km_masks/P03_px_center_J0.55.mp4",
+   "prompt": "A small blue box with a yellow top sits on a wooden table. The box is pushed and slides across the smooth wooden tabletop, then comes to rest. The camera is static and looks down at the table from above at an angle. Soft indoor lighting, realistic, high detail."
+  },
+  {
+   "name": "P04_mx_center_J0.40__s42",
+   "seed": 42,
+   "controlnet_weight": 0.5,
+   "image": "/media/raghav/HardDrive1/HITCH/runs/vm_probe_20261211/start.png",
+   "mask": "/media/raghav/HardDrive1/HITCH/runs/vm_probe_20261211/km_masks/P04_mx_center_J0.40.mp4",
+   "prompt": "A small blue box with a yellow top sits on a wooden table. The box is pushed and slides across the smooth wooden tabletop, then comes to rest. The camera is static and looks down at the table from above at an angle. Soft indoor lighting, realistic, high detail."
+  },
+  {
+   "name": "P05_py_center_J0.40__s42",
+   "seed": 42,
+   "controlnet_weight": 0.5,
+   "image": "/media/raghav/HardDrive1/HITCH/runs/vm_probe_20261211/start.png",
+   "mask": "/media/raghav/HardDrive1/HITCH/runs/vm_probe_20261211/km_masks/P05_py_center_J0.40.mp4",
+   "prompt": "A small blue box with a yellow top sits on a wooden table. The box is pushed and slides across the smooth wooden tabletop, then comes to rest. The camera is static and looks down at the table from above at an angle. Soft indoor lighting, realistic, high detail."
+  },
+  {
+   "name": "P06_my_center_J0.40__s42",
+   "seed": 42,
+   "controlnet_weight": 0.5,
+   "image": "/media/raghav/HardDrive1/HITCH/runs/vm_probe_20261211/start.png",
+   "mask": "/media/raghav/HardDrive1/HITCH/runs/vm_probe_20261211/km_masks/P06_my_center_J0.40.mp4",
+   "prompt": "A small blue box with a yellow top sits on a wooden table. The box is pushed and slides across the smooth wooden tabletop, then comes to rest. The camera is static and looks down at the table from above at an angle. Soft indoor lighting, realistic, high detail."
+  },
+  {
+   "name": "P07_px_offy+2_J0.30__s42",
+   "seed": 42,
+   "controlnet_weight": 0.5,
+   "image": "/media/raghav/HardDrive1/HITCH/runs/vm_probe_20261211/start.png",
+   "mask": "/media/raghav/HardDrive1/HITCH/runs/vm_probe_20261211/km_masks/P07_px_offy+2_J0.30.mp4",
+   "prompt": "A small blue box with a yellow top sits on a wooden table. The box is pushed and slides across the smooth wooden tabletop, then comes to rest. The camera is static and looks down at the table from above at an angle. Soft indoor lighting, realistic, high detail."
+  },
+  {
+   "name": "P07_px_offy+2_J0.30__s7",
+   "seed": 7,
+   "controlnet_weight": 0.5,
+   "image": "/media/raghav/HardDrive1/HITCH/runs/vm_probe_20261211/start.png",
+   "mask": "/media/raghav/HardDrive1/HITCH/runs/vm_probe_20261211/km_masks/P07_px_offy+2_J0.30.mp4",
+   "prompt": "A small blue box with a yellow top sits on a wooden table. The box is pushed and slides across the smooth wooden tabletop, then comes to rest. The camera is static and looks down at the table from above at an angle. Soft indoor lighting, realistic, high detail."
+  },
+  {
+   "name": "P08_px_offy-2_J0.30__s42",
+   "seed": 42,
+   "controlnet_weight": 0.5,
+   "image": "/media/raghav/HardDrive1/HITCH/runs/vm_probe_20261211/start.png",
+   "mask": "/media/raghav/HardDrive1/HITCH/runs/vm_probe_20261211/km_masks/P08_px_offy-2_J0.30.mp4",
+   "prompt": "A small blue box with a yellow top sits on a wooden table. The box is pushed and slides across the smooth wooden tabletop, then comes to rest. The camera is static and looks down at the table from above at an angle. Soft indoor lighting, realistic, high detail."
+  },
+  {
+   "name": "P09_py_offx+2_J0.30__s42",
+   "seed": 42,
+   "controlnet_weight": 0.5,
+   "image": "/media/raghav/HardDrive1/HITCH/runs/vm_probe_20261211/start.png",
+   "mask": "/media/raghav/HardDrive1/HITCH/runs/vm_probe_20261211/km_masks/P09_py_offx+2_J0.30.mp4",
+   "prompt": "A small blue box with a yellow top sits on a wooden table. The box is pushed and slides across the smooth wooden tabletop, then comes to rest. The camera is static and looks down at the table from above at an angle. Soft indoor lighting, realistic, high detail."
+  },
+  {
+   "name": "P10_diag_corner_J0.40__s42",
+   "seed": 42,
+   "controlnet_weight": 0.5,
+   "image": "/media/raghav/HardDrive1/HITCH/runs/vm_probe_20261211/start.png",
+   "mask": "/media/raghav/HardDrive1/HITCH/runs/vm_probe_20261211/km_masks/P10_diag_corner_J0.40.mp4",
+   "prompt": "A small blue box with a yellow top sits on a wooden table. The box is pushed and slides across the smooth wooden tabletop, then comes to rest. The camera is static and looks down at the table from above at an angle. Soft indoor lighting, realistic, high detail."
+  }
+ ]
+}
