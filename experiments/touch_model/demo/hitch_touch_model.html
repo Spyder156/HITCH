@@ -1,0 +1,203 @@
+<title>HITCH Touch Model</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: one reading column; video grids stack to one column on phones. Lab-notebook feel, yellow = the tracker's top marker, red = the touch. */
+:root {
+  --bg: #f5f6f8;
+  --panel: #ffffff;
+  --fg: #1b1f27;
+  --muted: #5b6372;
+  --line: #dde1e8;
+  --marker: #b98f00;     /* yellow top plate, darkened for text on light */
+  --touch: #d23a2f;      /* the red touch arrow drawn on every video */
+  --good: #1f7a4d;
+  --bad: #b23a2f;
+  --chip: #eef0f4;
+  --display: "Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
+  --body: "IBM Plex Sans", "Segoe UI", system-ui, sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #12151b; --panel: #1a1e26; --fg: #e8ebf1; --muted: #9aa3b2; --line: #2b313c;
+    --marker: #f0c419; --touch: #ff6b5e; --good: #4cc38a; --bad: #ff7a6e; --chip: #232833;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #12151b; --panel: #1a1e26; --fg: #e8ebf1; --muted: #9aa3b2; --line: #2b313c;
+  --marker: #f0c419; --touch: #ff6b5e; --good: #4cc38a; --bad: #ff7a6e; --chip: #232833;
+  color-scheme: dark;
+}
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 16px; line-height: 1.55; }
+.wrap { max-width: 1080px; margin: 0 auto; padding-inline: 20px; padding-block: 40px 64px; display: grid; gap: 48px; }
+h1, h2 { font-family: var(--display); text-wrap: balance; margin: 0; line-height: 1.1; }
+h1 { font-size: clamp(2rem, 5vw, 3rem); letter-spacing: -0.02em; }
+h2 { font-size: 1.6rem; letter-spacing: -0.01em; }
+p { margin: 0; max-width: 68ch; }
+.eyebrow { font-family: var(--mono); font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+header { display: grid; gap: 14px; }
+section { display: grid; gap: 18px; }
+.lede { font-size: 1.08rem; color: var(--muted); }
+.touch { color: var(--touch); font-weight: 600; }
+.marker { color: var(--marker); font-weight: 600; }
+.legend { display: flex; flex-wrap: wrap; gap: 10px; }
+.chip { font-family: var(--mono); font-size: 0.82rem; background: var(--chip); border-radius: 6px; padding: 4px 10px; }
+video { width: 100%; max-width: 100%; display: block; border-radius: 8px; background: #000; }
+.train-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 18px; }
+.train-card { display: grid; gap: 8px; min-width: 0; }
+.train-card dl { display: grid; grid-template-columns: auto 1fr; gap: 2px 12px; margin: 0; font-size: 0.88rem; }
+.train-card dt { color: var(--muted); }
+.train-card dd { margin: 0; font-family: var(--mono); font-variant-numeric: tabular-nums; }
+.test { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); gap: 22px; align-items: start;
+        padding-block: 22px; border-top: 1px solid var(--line); }
+.test:first-of-type { border-top: none; }
+.test h3 { margin: 0 0 6px; font-family: var(--display); font-size: 1.15rem; }
+.test .note { color: var(--muted); font-size: 0.95rem; margin-bottom: 12px; }
+@media (max-width: 760px) { .test { grid-template-columns: 1fr; } }
+.tbl-wrap { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; font-size: 0.92rem; }
+th, td { text-align: right; padding: 6px 10px; border-bottom: 1px solid var(--line); white-space: nowrap; }
+th:first-child, td:first-child { text-align: left; }
+thead th { font-family: var(--mono); font-weight: 500; font-size: 0.78rem; letter-spacing: 0.04em; text-transform: uppercase; color: var(--muted); }
+td.num { font-family: var(--mono); }
+tr.truth td { font-weight: 600; }
+.good { color: var(--good); font-weight: 600; }
+.bad { color: var(--bad); font-weight: 600; }
+.panel { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 18px 20px; display: grid; gap: 12px; }
+ul { margin: 0; padding-left: 1.2em; display: grid; gap: 6px; max-width: 70ch; }
+.small { font-size: 0.88rem; color: var(--muted); }
+@media (prefers-reduced-motion: reduce) { video { animation: none; } }
+</style>
+
+<div class="wrap">
+  <header>
+    <div class="eyebrow">HITCH · touch-trained video physics · 12 Dec 2026</div>
+    <h1>HITCH Touch Model</h1>
+    <p class="lede">We fine-tuned a video model (Force Prompting, built on CogVideoX-5B) so that it predicts how a box moves when an invisible finger pushes it. Here is exactly what it trained on, and how it does on pushes it has never seen, next to the simulator's true answer.</p>
+    <div class="legend">
+      <span class="chip"><span class="touch">red dot</span> = where the finger touches</span>
+      <span class="chip"><span class="touch">arrow</span> = push direction, longer = pushes farther</span>
+      <span class="chip"><span class="marker">yellow top</span> = marker we track to measure the result</span>
+    </div>
+  </header>
+
+  <section aria-labelledby="train-h">
+    <div class="eyebrow">What it learns from</div>
+    <h2 id="train-h">Training clips: 2,000 simulated pushes like these</h2>
+    <p>Each clip is a box on a table in MuJoCo. An invisible finger touches one side at a chosen point and moves a set distance in a chosen direction. Box size, color, table texture, camera angle, touch point, direction and push length are all random. The model sees only the first frame plus the touch, and must produce the rest of the video. Five percent of clips have no push at all.</p>
+    <div class="train-grid" id="train-grid"></div>
+    <p class="small">Clips play at real speed (24 fps). The arrow disappears when the finger reaches the box. A push can move the box less than the finger travels when the finger slides along the face or off a corner.</p>
+  </section>
+
+  <section aria-labelledby="test-h">
+    <div class="eyebrow">How it does on unseen pushes</div>
+    <h2 id="test-h">Held-out tests: truth vs original model vs ours</h2>
+    <p>Each video shows one push the model never trained on. Top left is the simulator's true result. Top right is the original Force Prompting model. The bottom row is our model after 500 steps and the final model after 1,500 steps. These six were picked to show both good and bad cases, not just wins.</p>
+    <div id="tests"></div>
+  </section>
+
+  <section aria-labelledby="score-h">
+    <div class="eyebrow">Scoreboard</div>
+    <h2 id="score-h">All 45 test pushes, original vs ours</h2>
+    <p>Held-out pushes use the training look (new boxes, touches and camera angles). Never-seen pushes add a marble table and blue boxes the model never trained on.</p>
+    <div class="tbl-wrap">
+      <table>
+        <thead><tr><th>Measure</th><th>Original</th><th>Ours · 500</th><th>Ours · final</th><th>Original</th><th>Ours · 500</th><th>Ours · final</th></tr>
+          <tr><th></th><th colspan="3" style="text-align:center">held-out (30)</th><th colspan="3" style="text-align:center">never-seen look (15)</th></tr></thead>
+        <tbody>
+          <tr><td>Box moves when pushed</td><td class="num">14/29</td><td class="num good">29/29</td><td class="num good">29/29</td><td class="num">8/14</td><td class="num good">14/14</td><td class="num good">14/14</td></tr>
+          <tr><td>Direction error (median)</td><td class="num">37.6°</td><td class="num">22.8°</td><td class="num good">16.3°</td><td class="num">24.0°</td><td class="num">17.3°</td><td class="num good">7.3°</td></tr>
+          <tr><td>End-position error (median)</td><td class="num">6.8 cm</td><td class="num good">4.3 cm</td><td class="num good">4.6 cm</td><td class="num good">3.5 cm</td><td class="num">4.1 cm</td><td class="num bad">4.8 cm</td></tr>
+          <tr><td>Distance vs truth (median)</td><td class="num">0.01×</td><td class="num">1.39×</td><td class="num">1.48×</td><td class="num">0.64×</td><td class="num bad">2.11×</td><td class="num bad">1.78×</td></tr>
+          <tr><td>Bigger push → farther (rank corr.)</td><td class="num">0.32</td><td class="num good">0.81</td><td class="num">0.57</td><td class="num">0.47</td><td class="num">0.68</td><td class="num good">0.89</td></tr>
+          <tr><td>Off-center push turns the right way</td><td class="num">4/22</td><td class="num">10/22</td><td class="num good">15/22</td><td class="num">1/9</td><td class="num good">5/9</td><td class="num good">5/9</td></tr>
+          <tr><td>Turn error (median)</td><td class="num">12.4°</td><td class="num">11.2°</td><td class="num good">10.1°</td><td class="num">11.1°</td><td class="num good">4.8°</td><td class="num good">5.4°</td></tr>
+          <tr><td>No-push clip stays still</td><td class="num">1/1</td><td class="num bad">0/1</td><td class="num bad">0/1</td><td class="num">1/1</td><td class="num bad">0/1</td><td class="num good">1/1</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="small">True push median: 6.5 cm (held-out), 6.2 cm (never-seen). One random seed per push. Pick by pick, the final model lands closer to the true end position than the original on 24 of 43 pushes.</p>
+    <div class="tbl-wrap">
+      <table>
+        <thead><tr><th>Training progress (same 20 pushes)</th><th>Original</th><th>Step 500</th><th>Step 1000</th><th>Final 1500</th></tr></thead>
+        <tbody>
+          <tr><td>Direction error (median)</td><td class="num">34.8°</td><td class="num good">10.9°</td><td class="num bad">32.9°</td><td class="num">16.8°</td></tr>
+          <tr><td>End-position error (median)</td><td class="num">7.1 cm</td><td class="num good">5.4 cm</td><td class="num bad">8.7 cm</td><td class="num">5.8 cm</td></tr>
+          <tr><td>Distance vs truth (median)</td><td class="num">0.48×</td><td class="num">1.52×</td><td class="num bad">1.95×</td><td class="num">1.50×</td></tr>
+          <tr><td>Turns the right way</td><td class="num">3/16</td><td class="num">8/16</td><td class="num good">12/16</td><td class="num good">11/16</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section aria-labelledby="read-h">
+    <div class="eyebrow">Reading</div>
+    <h2 id="read-h">What it learned, and what it hasn't</h2>
+    <div class="panel">
+      <ul>
+        <li><strong>Learned:</strong> move along the touch. The final model's direction error is 16° on held-out pushes and 7° on the never-seen look, against 38° and 24° for the original. The turn direction is right on 15 of 22 off-center pushes, up from 4.</li>
+        <li><strong>Not learned yet:</strong> exact distance. It overshoots small pushes (about 1.5× too far), so its end-position error is no better than step 500, and on the never-seen look it is worse than the original, which often just leaves the box where it was.</li>
+        <li><strong>Training helps unevenly:</strong> direction and turn sign improve with more steps; distance calibration does not, and step 1,000 was worse than both step 500 and the final model. With one seed per push, part of this swing is noise.</li>
+        <li><strong>Fair warning:</strong> this is a home-field test. The model trained on this kind of simulated data, so beating the original is expected. The next tests check whether the touch format itself is what helps.</li>
+      </ul>
+    </div>
+    <div class="panel">
+      <strong>Next ideas to make it notice the small stuff</strong>
+      <ul>
+        <li>Weight the training loss on the box, so getting the box right counts far more than repainting the static table.</li>
+        <li>Draw the touch sharper: a crisp contact dot and an arrow to the end point, instead of a soft 20-pixel blob.</li>
+        <li>Reward fine-tuning: generate several videos per push, score each against the simulator, and train toward the better ones.</li>
+        <li>More data, weighted toward small pushes and off-center touches.</li>
+      </ul>
+    </div>
+  </section>
+</div>
+
+<script>
+const TRAIN = [
+  {file:"media/train_0.mp4", push:13.7, moved:7.6, turn:31.3, table:"green mat", off:-0.34, ang:-22},
+  {file:"media/train_1.mp4", push:18.1, moved:8.3, turn:-24.9, table:"dark wood", off:-0.53, ang:10},
+  {file:"media/train_2.mp4", push:4.3, moved:4.4, turn:-1.9, table:"wood", off:-0.29, ang:-11},
+  {file:"media/train_3.mp4", push:19.6, moved:18.8, turn:-30.5, table:"green mat", off:-0.42, ang:-11},
+  {file:"media/train_4.mp4", push:7.2, moved:6.5, turn:24.7, table:"wood", off:-0.58, ang:3},
+  {file:"media/train_5.mp4", push:16.3, moved:4.6, turn:-3.2, table:"grey lino", off:-0.68, ang:18}
+];
+const TESTS = [
+  {file:"media/test_0.mp4", title:"Long push, slightly off-center", note:"Step 500 matches both distance and turn. The final model gets the distance but loses most of the turn. The original goes 37° off course.",
+   truth:[14.2,25.2], base:[18.7,14.2,37], s500:[16.8,21.8,0], s1500:[13.0,4.2,6]},
+  {file:"media/test_1.mp4", title:"Long push, near the middle", note:"Step 500 is close. The final model veers 60° off course and over-turns: a regression.",
+   truth:[14.8,9.6], base:[19.5,4.1,22], s500:[16.6,-1.6,7], s1500:[10.6,23.2,60]},
+  {file:"media/test_2.mp4", title:"Off-center push that should turn the box 30°", note:"Both of ours get the distance right. Nobody gets the 30° turn.",
+   truth:[11.9,30.5], base:[12.5,-2.2,44], s500:[12.2,-3.2,11], s1500:[11.6,1.5,10]},
+  {file:"media/test_3.mp4", title:"Short off-center push", note:"The original doesn't move it. Ours overshoots. The final model turns the right way; step 500 turned it the wrong way.",
+   truth:[4.7,8.1], base:[0.0,0.0,null], s500:[7.5,-45.5,30], s1500:[7.0,13.0,33]},
+  {file:"media/test_4.mp4", title:"Short off-center push", note:"Step 500 failed badly. The final model now turns it the right way and by about the right amount, but pushes it twice as far.",
+   truth:[5.5,24.2], base:[0.0,-0.7,null], s500:[8.1,-46.0,44], s1500:[12.0,31.8,16]},
+  {file:"media/test_5.mp4", title:"No push at all", note:"The box should stay still. The original does. The final model drifts it 2 cm, step 500 drifted it 5 cm.",
+   truth:[0.0,0.0], base:[0.0,-0.2,null], s500:[5.0,-21.6,null], s1500:[2.1,-4.5,null]}
+];
+const fmt = (v, unit) => v === null ? "–" : `${v > 0 && unit === "°" ? "+" : ""}${v.toFixed(1)}${unit}`;
+const tg = document.getElementById("train-grid");
+TRAIN.forEach((c, i) => {
+  const d = document.createElement("div"); d.className = "train-card";
+  d.innerHTML = `<video src="${c.file}" autoplay muted loop playsinline controls aria-label="Training clip ${i+1}"></video>
+    <dl><dt>finger push</dt><dd>${c.push.toFixed(1)} cm</dd><dt>box moved</dt><dd>${c.moved.toFixed(1)} cm</dd>
+    <dt>box turned</dt><dd>${fmt(c.turn, "°")}</dd><dt>touch</dt><dd>${Math.round(Math.abs(c.off)*100)}% off-center, ${c.ang > 0 ? "+" : ""}${c.ang}° angle</dd>
+    <dt>table</dt><dd>${c.table}</dd></dl>`;
+  tg.appendChild(d);
+});
+const tests = document.getElementById("tests");
+TESTS.forEach((t, i) => {
+  const row = (name, v, cls) => `<tr class="${cls||""}"><td>${name}</td><td class="num">${v[0].toFixed(1)} cm</td><td class="num">${fmt(v[1], "°")}</td><td class="num">${v.length > 2 ? (v[2] === null ? "–" : v[2] + "°") : ""}</td></tr>`;
+  const d = document.createElement("article"); d.className = "test";
+  d.innerHTML = `<video src="${t.file}" autoplay muted loop playsinline controls aria-label="Test ${i+1} comparison"></video>
+    <div><h3>${t.title}</h3><p class="note">${t.note}</p>
+    <div class="tbl-wrap"><table><thead><tr><th></th><th>moved</th><th>turned</th><th>dir. error</th></tr></thead><tbody>
+    ${row("Truth", t.truth, "truth")}${row("Original", t.base)}${row("Ours · 500", t.s500)}${row("Ours · final", t.s1500)}
+    </tbody></table></div></div>`;
+  tests.appendChild(d);
+});
+</script>

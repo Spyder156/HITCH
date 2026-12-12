@@ -1,0 +1,140 @@
+[
+ {
+  "file": "media/test_0.mp4",
+  "name": "clip_99_00000",
+  "true_cm": 14.2,
+  "true_turn": 25.2,
+  "base": {
+   "dist_cm": 18.7,
+   "turn_deg": 14.2,
+   "dir_err": 37.0
+  },
+  "s500": {
+   "dist_cm": 16.8,
+   "turn_deg": 21.8,
+   "dir_err": 0.0
+  },
+  "s1000": {
+   "dist_cm": 16.9,
+   "turn_deg": 23.6,
+   "dir_err": 1.0
+  },
+  "offcenter": -0.16,
+  "push_cm": 18.8
+ },
+ {
+  "file": "media/test_1.mp4",
+  "name": "clip_99_00019",
+  "true_cm": 14.8,
+  "true_turn": 9.6,
+  "base": {
+   "dist_cm": 19.5,
+   "turn_deg": 4.1,
+   "dir_err": 22.0
+  },
+  "s500": {
+   "dist_cm": 16.6,
+   "turn_deg": -1.6,
+   "dir_err": 7.0
+  },
+  "s1000": {
+   "dist_cm": 18.9,
+   "turn_deg": 9.7,
+   "dir_err": 9.0
+  },
+  "offcenter": -0.06,
+  "push_cm": 14.9
+ },
+ {
+  "file": "media/test_2.mp4",
+  "name": "clip_99_00018",
+  "true_cm": 11.9,
+  "true_turn": 30.5,
+  "base": {
+   "dist_cm": 12.5,
+   "turn_deg": -2.2,
+   "dir_err": 44.0
+  },
+  "s500": {
+   "dist_cm": 12.2,
+   "turn_deg": -3.2,
+   "dir_err": 11.0
+  },
+  "s1000": {
+   "dist_cm": 23.3,
+   "turn_deg": -2.6,
+   "dir_err": 14.0
+  },
+  "offcenter": 0.35,
+  "push_cm": 19.3
+ },
+ {
+  "file": "media/test_3.mp4",
+  "name": "clip_99_00007",
+  "true_cm": 4.7,
+  "true_turn": 8.1,
+  "base": {
+   "dist_cm": 0.0,
+   "turn_deg": 0.0,
+   "dir_err": null
+  },
+  "s500": {
+   "dist_cm": 7.5,
+   "turn_deg": -45.5,
+   "dir_err": 30.0
+  },
+  "s1000": {
+   "dist_cm": 8.8,
+   "turn_deg": 37.4,
+   "dir_err": 16.0
+  },
+  "offcenter": 0.44,
+  "push_cm": 5.6
+ },
+ {
+  "file": "media/test_4.mp4",
+  "name": "clip_99_00016",
+  "true_cm": 5.5,
+  "true_turn": 24.2,
+  "base": {
+   "dist_cm": 0.0,
+   "turn_deg": -0.7,
+   "dir_err": null
+  },
+  "s500": {
+   "dist_cm": 8.1,
+   "turn_deg": -46.0,
+   "dir_err": 44.0
+  },
+  "s1000": {
+   "dist_cm": 13.0,
+   "turn_deg": -63.8,
+   "dir_err": 72.0
+  },
+  "offcenter": 0.4,
+  "push_cm": 7.0
+ },
+ {
+  "file": "media/test_5.mp4",
+  "name": "clip_99_00002",
+  "true_cm": 0.0,
+  "true_turn": 0.0,
+  "base": {
+   "dist_cm": 0.0,
+   "turn_deg": -0.2,
+   "dir_err": null
+  },
+  "s500": {
+   "dist_cm": 5.0,
+   "turn_deg": -21.6,
+   "dir_err": null
+  },
+  "s1000": {
+   "dist_cm": 3.5,
+   "turn_deg": -6.3,
+   "dir_err": null
+  },
+  "offcenter": 0.51,
+  "push_cm": 0.0
+ }
+]

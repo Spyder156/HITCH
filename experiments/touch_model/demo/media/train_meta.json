@@ -1,0 +1,56 @@
+[
+ {
+  "file": "media/train_0.mp4",
+  "push_cm": 13.7,
+  "moved_cm": 7.6,
+  "turn_deg": 31.3,
+  "table": "green_mat",
+  "offcenter": -0.34,
+  "angle_off": -22.0
+ },
+ {
+  "file": "media/train_1.mp4",
+  "push_cm": 18.1,
+  "moved_cm": 8.3,
+  "turn_deg": -24.9,
+  "table": "wood_c",
+  "offcenter": -0.53,
+  "angle_off": 10.0
+ },
+ {
+  "file": "media/train_2.mp4",
+  "push_cm": 4.3,
+  "moved_cm": 4.4,
+  "turn_deg": -1.9,
+  "table": "wood_a",
+  "offcenter": -0.29,
+  "angle_off": -11.0
+ },
+ {
+  "file": "media/train_3.mp4",
+  "push_cm": 19.6,
+  "moved_cm": 18.8,
+  "turn_deg": -30.5,
+  "table": "green_mat",
+  "offcenter": -0.42,
+  "angle_off": -11.0
+ },
+ {
+  "file": "media/train_4.mp4",
+  "push_cm": 7.2,
+  "moved_cm": 6.5,
+  "turn_deg": 24.7,
+  "table": "wood_a",
+  "offcenter": -0.58,
+  "angle_off": 3.0
+ },
+ {
+  "file": "media/train_5.mp4",
+  "push_cm": 16.3,
+  "moved_cm": 4.6,
+  "turn_deg": -3.2,
+  "table": "gray_lino",
+  "offcenter": -0.68,
+  "angle_off": 18.0
+ }
+]

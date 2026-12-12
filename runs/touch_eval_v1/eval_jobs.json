@@ -1,0 +1,636 @@
+{
+ "out_dir": "",
+ "steps": 50,
+ "jobs": [
+  {
+   "name": "clip_99_00000",
+   "split": "test",
+   "image": "/media/raghav/HardDrive1/HITCH/runs/touch_eval_v1/cond/clip_99_00000.png",
+   "poke_uv": [
+    239.97510996214518,
+    266.6037394198717
+   ],
+   "angle_deg": 97.21347197842053,
+   "force": 0.9394182065352015,
+   "prompt": "A small box with a yellow top sits on a table. The box is pushed and slides across the tabletop, then comes to rest. The camera is static and looks down at the table from above at an angle. Soft indoor lighting, realistic, high detail.",
+   "seed": 42,
+   "controlnet_weight": 1.0
+  },
+  {
+   "name": "clip_99_00001",
+   "split": "test",
+   "image": "/media/raghav/HardDrive1/HITCH/runs/touch_eval_v1/cond/clip_99_00001.png",
+   "poke_uv": [
+    301.2190377217433,
+    249.25470236241426
+   ],
+   "angle_deg": 90.23727199759517,
+   "force": 0.6725975883992692,
+   "prompt": "A small box with a yellow top sits on a table. The box is pushed and slides across the tabletop, then comes to rest. The camera is static and looks down at the table from above at an angle. Soft indoor lighting, realistic, high detail.",
+   "seed": 42,
+   "controlnet_weight": 1.0
+  },
+  {
+   "name": "clip_99_00002",
+   "split": "test",
+   "image": "/media/raghav/HardDrive1/HITCH/runs/touch_eval_v1/cond/clip_99_00002.png",
+   "poke_uv": [
+    300.37809413335975,
+    186.66060636432996
+   ],
+   "angle_deg": 37.77940089163217,
+   "force": 0.0,
+   "prompt": "A small box with a yellow top sits on a table. The box is pushed and slides across the tabletop, then comes to rest. The camera is static and looks down at the table from above at an angle. Soft indoor lighting, realistic, high detail.",
+   "seed": 42,
+   "controlnet_weight": 1.0
+  },
+  {
+   "name": "clip_99_00003",
+   "split": "test",
+   "image": "/media/raghav/HardDrive1/HITCH/runs/touch_eval_v1/cond/clip_99_00003.png",
+   "poke_uv": [
+    368.06479241032844,
+    233.45013675991729
+   ],
+   "angle_deg": 162.47565888900607,
+   "force": 0.6627071730807066,
+   "prompt": "A small box with a yellow top sits on a table. The box is pushed and slides across the tabletop, then comes to rest. The camera is static and looks down at the table from above at an angle. Soft indoor lighting, realistic, high detail.",
+   "seed": 42,
+   "controlnet_weight": 1.0
+  },
+  {
+   "name": "clip_99_00004",
+   "split": "test",
+   "image": "/media/raghav/HardDrive1/HITCH/runs/touch_eval_v1/cond/clip_99_00004.png",
+   "poke_uv": [
+    324.15517755220844,
+    216.5788410236649
+   ],
+   "angle_deg": 187.25828399411077,
+   "force": 0.7930124693520343,
+   "prompt": "A small box with a yellow top sits on a table. The box is pushed and slides across the tabletop, then comes to rest. The camera is static and looks down at the table from above at an angle. Soft indoor lighting, realistic, high detail.",
+   "seed": 42,
+   "controlnet_weight": 1.0
+  },
+  {
+   "name": "clip_99_00005",
+   "split": "test",
+   "image": "/media/raghav/HardDrive1/HITCH/runs/touch_eval_v1/cond/clip_99_00005.png",
+   "poke_uv": [
+    304.2446659188186,
+    222.62408048701027
+   ],
+   "angle_deg": 317.8558838269468,
+   "force": 0.8914325791802838,
+   "prompt": "A small box with a yellow top sits on a table. The box is pushed and slides across the tabletop, then comes to rest. The camera is static and looks down at the table from above at an angle. Soft indoor lighting, realistic, high detail.",
+   "seed": 42,
+   "controlnet_weight": 1.0
+  },
+  {
+   "name": "clip_99_00006",
+   "split": "test",
+   "image": "/media/raghav/HardDrive1/HITCH/runs/touch_eval_v1/cond/clip_99_00006.png",
+   "poke_uv": [
+    412.7766172874707,
+    114.32572357607941
+   ],
+   "angle_deg": 220.52313074780872,
+   "force": 0.5878797906778657,
+   "prompt": "A small box with a yellow top sits on a table. The box is pushed and slides across the tabletop, then comes to rest. The camera is static and looks down at the table from above at an angle. Soft indoor lighting, realistic, high detail.",
+   "seed": 42,
+   "controlnet_weight": 1.0
+  },
+  {
+   "name": "clip_99_00007",
+   "split": "test",
+   "image": "/media/raghav/HardDrive1/HITCH/runs/touch_eval_v1/cond/clip_99_00007.png",
+   "poke_uv": [
+    340.35721776649274,
+    153.86794731074679
+   ],
+   "angle_deg": 174.8973230614807,
+   "force": 0.2810493091091731,
+   "prompt": "A small box with a yellow top sits on a table. The box is pushed and slides across the tabletop, then comes to rest. The camera is static and looks down at the table from above at an angle. Soft indoor lighting, realistic, high detail.",
+   "seed": 42,
+   "controlnet_weight": 1.0
+  },
+  {
+   "name": "clip_99_00008",
+   "split": "test",
+   "image": "/media/raghav/HardDrive1/HITCH/runs/touch_eval_v1/cond/clip_99_00008.png",
+   "poke_uv": [
+    304.88374480902775,
+    208.6189543579781
+   ],
+   "angle_deg": 34.625228620773555,
+   "force": 0.7417783202875523,
+   "prompt": "A small box with a yellow top sits on a table. The box is pushed and slides across the tabletop, then comes to rest. The camera is static and looks down at the table from above at an angle. Soft indoor lighting, realistic, high detail.",
+   "seed": 42,
+   "controlnet_weight": 1.0
+  },
+  {
+   "name": "clip_99_00009",
+   "split": "test",
+   "image": "/media/raghav/HardDrive1/HITCH/runs/touch_eval_v1/cond/clip_99_00009.png",
+   "poke_uv": [
+    315.9024227594425,
+    170.4419043346412
+   ],
+   "angle_deg": 203.12016072051875,
+   "force": 0.20871426821832356,
+   "prompt": "A small box with a yellow top sits on a table. The box is pushed and slides across the tabletop, then comes to rest. The camera is static and looks down at the table from above at an angle. Soft indoor lighting, realistic, high detail.",
+   "seed": 42,
+   "controlnet_weight": 1.0
+  },
+  {
+   "name": "clip_99_00010",
+   "split": "test",
+   "image": "/media/raghav/HardDrive1/HITCH/runs/touch_eval_v1/cond/clip_99_00010.png",
+   "poke_uv": [
+    393.59122302752417,
+    172.53402932055224
+   ],
+   "angle_deg": 51.788643403995046,
+   "force": 0.05514567173338324,
+   "prompt": "A small box with a yellow top sits on a table. The box is pushed and slides across the tabletop, then comes to rest. The camera is static and looks down at the table from above at an angle. Soft indoor lighting, realistic, high detail.",
+   "seed": 42,
+   "controlnet_weight": 1.0
+  },
+  {
+   "name": "clip_99_00011",
+   "split": "test",
+   "image": "/media/raghav/HardDrive1/HITCH/runs/touch_eval_v1/cond/clip_99_00011.png",
+   "poke_uv": [
+    284.17389270363515,
+    125.96696818423281
+   ],
+   "angle_deg": 207.78753083707008,
+   "force": 0.4963188624723626,
+   "prompt": "A small box with a yellow top sits on a table. The box is pushed and slides across the tabletop, then comes to rest. The camera is static and looks down at the table from above at an angle. Soft indoor lighting, realistic, high detail.",
+   "seed": 42,
+   "controlnet_weight": 1.0
+  },
+  {
+   "name": "clip_99_00012",
+   "split": "test",
+   "image": "/media/raghav/HardDrive1/HITCH/runs/touch_eval_v1/cond/clip_99_00012.png",
+   "poke_uv": [
+    306.04740115878434,
+    234.01408434502468
+   ],
+   "angle_deg": 67.75220124386705,
+   "force": 0.7026246513208059,
+   "prompt": "A small box with a yellow top sits on a table. The box is pushed and slides across the tabletop, then comes to rest. The camera is static and looks down at the table from above at an angle. Soft indoor lighting, realistic, high detail.",
+   "seed": 42,
+   "controlnet_weight": 1.0
+  },
+  {
+   "name": "clip_99_00013",
+   "split": "test",
+   "image": "/media/raghav/HardDrive1/HITCH/runs/touch_eval_v1/cond/clip_99_00013.png",
+   "poke_uv": [
+    284.9033799059815,
+    126.47846587841939
+   ],
+   "angle_deg": 348.992445204035,
+   "force": 0.4672858800227724,
+   "prompt": "A small box with a yellow top sits on a table. The box is pushed and slides across the tabletop, then comes to rest. The camera is static and looks down at the table from above at an angle. Soft indoor lighting, realistic, high detail.",
+   "seed": 42,
+   "controlnet_weight": 1.0
+  },
+  {
+   "name": "clip_99_00014",
+   "split": "test",
+   "image": "/media/raghav/HardDrive1/HITCH/runs/touch_eval_v1/cond/clip_99_00014.png",
+   "poke_uv": [
+    428.9275179275818,
+    123.26858814354193
+   ],
+   "angle_deg": 197.9124427816039,
+   "force": 0.48041400843139437,
+   "prompt": "A small box with a yellow top sits on a table. The box is pushed and slides across the tabletop, then comes to rest. The camera is static and looks down at the table from above at an angle. Soft indoor lighting, realistic, high detail.",
+   "seed": 42,
+   "controlnet_weight": 1.0
+  },
+  {
+   "name": "clip_99_00015",
+   "split": "test",
+   "image": "/media/raghav/HardDrive1/HITCH/runs/touch_eval_v1/cond/clip_99_00015.png",
+   "poke_uv": [
+    195.73964762103122,
+    186.95243596076847
+   ],
+   "angle_deg": 84.67874418970163,
+   "force": 0.06842030527606682,
+   "prompt": "A small box with a yellow top sits on a table. The box is pushed and slides across the tabletop, then comes to rest. The camera is static and looks down at the table from above at an angle. Soft indoor lighting, realistic, high detail.",
+   "seed": 42,
+   "controlnet_weight": 1.0
+  },
+  {
+   "name": "clip_99_00016",
+   "split": "test",
+   "image": "/media/raghav/HardDrive1/HITCH/runs/touch_eval_v1/cond/clip_99_00016.png",
+   "poke_uv": [
+    342.69346588154616,
+    150.0017816407075
+   ],
+   "angle_deg": 168.74763560111555,
+   "force": 0.3514587218628873,
+   "prompt": "A small box with a yellow top sits on a table. The box is pushed and slides across the tabletop, then comes to rest. The camera is static and looks down at the table from above at an angle. Soft indoor lighting, realistic, high detail.",
+   "seed": 42,
+   "controlnet_weight": 1.0
+  },
+  {
+   "name": "clip_99_00017",
+   "split": "test",
+   "image": "/media/raghav/HardDrive1/HITCH/runs/touch_eval_v1/cond/clip_99_00017.png",
+   "poke_uv": [
+    269.10531265328535,
+    146.75756665699362
+   ],
+   "angle_deg": 315.0108766911724,
+   "force": 0.21813297089408587,
+   "prompt": "A small box with a yellow top sits on a table. The box is pushed and slides across the tabletop, then comes to rest. The camera is static and looks down at the table from above at an angle. Soft indoor lighting, realistic, high detail.",
+   "seed": 42,
+   "controlnet_weight": 1.0
+  },
+  {
+   "name": "clip_99_00018",
+   "split": "test",
+   "image": "/media/raghav/HardDrive1/HITCH/runs/touch_eval_v1/cond/clip_99_00018.png",
+   "poke_uv": [
+    255.10153252786733,
+    191.1129060169057
+   ],
+   "angle_deg": 18.520440137479746,
+   "force": 0.9660756369246916,
+   "prompt": "A small box with a yellow top sits on a table. The box is pushed and slides across the tabletop, then comes to rest. The camera is static and looks down at the table from above at an angle. Soft indoor lighting, realistic, high detail.",
+   "seed": 42,
+   "controlnet_weight": 1.0
+  },
+  {
+   "name": "clip_99_00019",
+   "split": "test",
+   "image": "/media/raghav/HardDrive1/HITCH/runs/touch_eval_v1/cond/clip_99_00019.png",
+   "poke_uv": [
+    358.099402786349,
+    146.74775131216944
+   ],
+   "angle_deg": 197.31393431496582,
+   "force": 0.7449301727695808,
+   "prompt": "A small box with a yellow top sits on a table. The box is pushed and slides across the tabletop, then comes to rest. The camera is static and looks down at the table from above at an angle. Soft indoor lighting, realistic, high detail.",
+   "seed": 42,
+   "controlnet_weight": 1.0
+  },
+  {
+   "name": "clip_99_00020",
+   "split": "test",
+   "image": "/media/raghav/HardDrive1/HITCH/runs/touch_eval_v1/cond/clip_99_00020.png",
+   "poke_uv": [
+    240.86518080490498,
+    194.68398596469427
+   ],
+   "angle_deg": 357.2749836228483,
+   "force": 0.3441006081951452,
+   "prompt": "A small box with a yellow top sits on a table. The box is pushed and slides across the tabletop, then comes to rest. The camera is static and looks down at the table from above at an angle. Soft indoor lighting, realistic, high detail.",
+   "seed": 42,
+   "controlnet_weight": 1.0
+  },
+  {
+   "name": "clip_99_00021",
+   "split": "test",
+   "image": "/media/raghav/HardDrive1/HITCH/runs/touch_eval_v1/cond/clip_99_00021.png",
+   "poke_uv": [
+    363.2014203840918,
+    182.28934485329478
+   ],
+   "angle_deg": 9.826658796318751,
+   "force": 0.12333185706989681,
+   "prompt": "A small box with a yellow top sits on a table. The box is pushed and slides across the tabletop, then comes to rest. The camera is static and looks down at the table from above at an angle. Soft indoor lighting, realistic, high detail.",
+   "seed": 42,
+   "controlnet_weight": 1.0
+  },
+  {
+   "name": "clip_99_00022",
+   "split": "test",
+   "image": "/media/raghav/HardDrive1/HITCH/runs/touch_eval_v1/cond/clip_99_00022.png",
+   "poke_uv": [
+    292.10058432956055,
+    175.92883584646415
+   ],
+   "angle_deg": 187.0179014154398,
+   "force": 0.5787270176193835,
+   "prompt": "A small box with a yellow top sits on a table. The box is pushed and slides across the tabletop, then comes to rest. The camera is static and looks down at the table from above at an angle. Soft indoor lighting, realistic, high detail.",
+   "seed": 42,
+   "controlnet_weight": 1.0
+  },
+  {
+   "name": "clip_99_00023",
+   "split": "test",
+   "image": "/media/raghav/HardDrive1/HITCH/runs/touch_eval_v1/cond/clip_99_00023.png",
+   "poke_uv": [
+    313.47054918506115,
+    130.4998377095152
+   ],
+   "angle_deg": 334.986060249025,
+   "force": 0.23817099731831232,
+   "prompt": "A small box with a yellow top sits on a table. The box is pushed and slides across the tabletop, then comes to rest. The camera is static and looks down at the table from above at an angle. Soft indoor lighting, realistic, high detail.",
+   "seed": 42,
+   "controlnet_weight": 1.0
+  },
+  {
+   "name": "clip_99_00024",
+   "split": "test",
+   "image": "/media/raghav/HardDrive1/HITCH/runs/touch_eval_v1/cond/clip_99_00024.png",
+   "poke_uv": [
+    229.7482709348081,
+    234.72135451539208
+   ],
+   "angle_deg": 14.569593790046568,
+   "force": 0.34636058727508817,
+   "prompt": "A small box with a yellow top sits on a table. The box is pushed and slides across the tabletop, then comes to rest. The camera is static and looks down at the table from above at an angle. Soft indoor lighting, realistic, high detail.",
+   "seed": 42,
+   "controlnet_weight": 1.0
+  },
+  {
+   "name": "clip_99_00025",
+   "split": "test",
+   "image": "/media/raghav/HardDrive1/HITCH/runs/touch_eval_v1/cond/clip_99_00025.png",
+   "poke_uv": [
+    294.9244632849478,
+    169.59911056746898
+   ],
+   "angle_deg": 349.656351831531,
+   "force": 0.9311386530579208,
+   "prompt": "A small box with a yellow top sits on a table. The box is pushed and slides across the tabletop, then comes to rest. The camera is static and looks down at the table from above at an angle. Soft indoor lighting, realistic, high detail.",
+   "seed": 42,
+   "controlnet_weight": 1.0
+  },
+  {
+   "name": "clip_99_00026",
+   "split": "test",
+   "image": "/media/raghav/HardDrive1/HITCH/runs/touch_eval_v1/cond/clip_99_00026.png",
+   "poke_uv": [
+    382.93349522576347,
+    221.75202043169594
+   ],
+   "angle_deg": 107.96149359731841,
+   "force": 0.3896215700856702,
+   "prompt": "A small box with a yellow top sits on a table. The box is pushed and slides across the tabletop, then comes to rest. The camera is static and looks down at the table from above at an angle. Soft indoor lighting, realistic, high detail.",
+   "seed": 42,
+   "controlnet_weight": 1.0
+  },
+  {
+   "name": "clip_99_00027",
+   "split": "test",
+   "image": "/media/raghav/HardDrive1/HITCH/runs/touch_eval_v1/cond/clip_99_00027.png",
+   "poke_uv": [
+    319.5040278483638,
+    231.6324026623652
+   ],
+   "angle_deg": 34.254404576969485,
+   "force": 0.6700298925898859,
+   "prompt": "A small box with a yellow top sits on a table. The box is pushed and slides across the tabletop, then comes to rest. The camera is static and looks down at the table from above at an angle. Soft indoor lighting, realistic, high detail.",
+   "seed": 42,
+   "controlnet_weight": 1.0
+  },
+  {
+   "name": "clip_99_00028",
+   "split": "test",
+   "image": "/media/raghav/HardDrive1/HITCH/runs/touch_eval_v1/cond/clip_99_00028.png",
+   "poke_uv": [
+    270.86511128758616,
+    166.52843225106008
+   ],
+   "angle_deg": 302.14689230550204,
+   "force": 0.24036169147021408,
+   "prompt": "A small box with a yellow top sits on a table. The box is pushed and slides across the tabletop, then comes to rest. The camera is static and looks down at the table from above at an angle. Soft indoor lighting, realistic, high detail.",
+   "seed": 42,
+   "controlnet_weight": 1.0
+  },
+  {
+   "name": "clip_99_00029",
+   "split": "test",
+   "image": "/media/raghav/HardDrive1/HITCH/runs/touch_eval_v1/cond/clip_99_00029.png",
+   "poke_uv": [
+    452.0279649481362,
+    186.82595491417607
+   ],
+   "angle_deg": 263.96217350064035,
+   "force": 0.9188029138526889,
+   "prompt": "A small box with a yellow top sits on a table. The box is pushed and slides across the tabletop, then comes to rest. The camera is static and looks down at the table from above at an angle. Soft indoor lighting, realistic, high detail.",
+   "seed": 42,
+   "controlnet_weight": 1.0
+  },
+  {
+   "name": "clip_98_00000",
+   "split": "test_ood",
+   "image": "/media/raghav/HardDrive1/HITCH/runs/touch_eval_v1/cond/clip_98_00000.png",
+   "poke_uv": [
+    376.27660340676795,
+    213.94838916258217
+   ],
+   "angle_deg": 353.1751018717369,
+   "force": 0.4273862836493037,
+   "prompt": "A small box with a yellow top sits on a table. The box is pushed and slides across the tabletop, then comes to rest. The camera is static and looks down at the table from above at an angle. Soft indoor lighting, realistic, high detail.",
+   "seed": 42,
+   "controlnet_weight": 1.0
+  },
+  {
+   "name": "clip_98_00001",
+   "split": "test_ood",
+   "image": "/media/raghav/HardDrive1/HITCH/runs/touch_eval_v1/cond/clip_98_00001.png",
+   "poke_uv": [
+    367.2553630029004,
+    239.49494085680604
+   ],
+   "angle_deg": 135.30136154680994,
+   "force": 0.08239305880082472,
+   "prompt": "A small box with a yellow top sits on a table. The box is pushed and slides across the tabletop, then comes to rest. The camera is static and looks down at the table from above at an angle. Soft indoor lighting, realistic, high detail.",
+   "seed": 42,
+   "controlnet_weight": 1.0
+  },
+  {
+   "name": "clip_98_00002",
+   "split": "test_ood",
+   "image": "/media/raghav/HardDrive1/HITCH/runs/touch_eval_v1/cond/clip_98_00002.png",
+   "poke_uv": [
+    396.86119040874416,
+    159.2570461869117
+   ],
+   "angle_deg": 269.82884384146183,
+   "force": 0.10725693165746966,
+   "prompt": "A small box with a yellow top sits on a table. The box is pushed and slides across the tabletop, then comes to rest. The camera is static and looks down at the table from above at an angle. Soft indoor lighting, realistic, high detail.",
+   "seed": 42,
+   "controlnet_weight": 1.0
+  },
+  {
+   "name": "clip_98_00003",
+   "split": "test_ood",
+   "image": "/media/raghav/HardDrive1/HITCH/runs/touch_eval_v1/cond/clip_98_00003.png",
+   "poke_uv": [
+    252.79560714181986,
+    221.79548911227192
+   ],
+   "angle_deg": 36.657296572956334,
+   "force": 0.4148012248173822,
+   "prompt": "A small box with a yellow top sits on a table. The box is pushed and slides across the tabletop, then comes to rest. The camera is static and looks down at the table from above at an angle. Soft indoor lighting, realistic, high detail.",
+   "seed": 42,
+   "controlnet_weight": 1.0
+  },
+  {
+   "name": "clip_98_00004",
+   "split": "test_ood",
+   "image": "/media/raghav/HardDrive1/HITCH/runs/touch_eval_v1/cond/clip_98_00004.png",
+   "poke_uv": [
+    341.79979203450677,
+    173.1429437795867
+   ],
+   "angle_deg": 320.7626366267135,
+   "force": 0.05076545804179286,
+   "prompt": "A small box with a yellow top sits on a table. The box is pushed and slides across the tabletop, then comes to rest. The camera is static and looks down at the table from above at an angle. Soft indoor lighting, realistic, high detail.",
+   "seed": 42,
+   "controlnet_weight": 1.0
+  },
+  {
+   "name": "clip_98_00005",
+   "split": "test_ood",
+   "image": "/media/raghav/HardDrive1/HITCH/runs/touch_eval_v1/cond/clip_98_00005.png",
+   "poke_uv": [
+    420.9361165215857,
+    190.2459044530438
+   ],
+   "angle_deg": 147.60152609829896,
+   "force": 0.44732177962701053,
+   "prompt": "A small box with a yellow top sits on a table. The box is pushed and slides across the tabletop, then comes to rest. The camera is static and looks down at the table from above at an angle. Soft indoor lighting, realistic, high detail.",
+   "seed": 42,
+   "controlnet_weight": 1.0
+  },
+  {
+   "name": "clip_98_00006",
+   "split": "test_ood",
+   "image": "/media/raghav/HardDrive1/HITCH/runs/touch_eval_v1/cond/clip_98_00006.png",
+   "poke_uv": [
+    336.22971203348766,
+    217.5160028425997
+   ],
+   "angle_deg": 28.698101527067923,
+   "force": 0.7152516793382327,
+   "prompt": "A small box with a yellow top sits on a table. The box is pushed and slides across the tabletop, then comes to rest. The camera is static and looks down at the table from above at an angle. Soft indoor lighting, realistic, high detail.",
+   "seed": 42,
+   "controlnet_weight": 1.0
+  },
+  {
+   "name": "clip_98_00007",
+   "split": "test_ood",
+   "image": "/media/raghav/HardDrive1/HITCH/runs/touch_eval_v1/cond/clip_98_00007.png",
+   "poke_uv": [
+    253.87241101627615,
+    216.51703464388302
+   ],
+   "angle_deg": 38.287379999018604,
+   "force": 0.08535622360111228,
+   "prompt": "A small box with a yellow top sits on a table. The box is pushed and slides across the tabletop, then comes to rest. The camera is static and looks down at the table from above at an angle. Soft indoor lighting, realistic, high detail.",
+   "seed": 42,
+   "controlnet_weight": 1.0
+  },
+  {
+   "name": "clip_98_00008",
+   "split": "test_ood",
+   "image": "/media/raghav/HardDrive1/HITCH/runs/touch_eval_v1/cond/clip_98_00008.png",
+   "poke_uv": [
+    212.93221546241483,
+    231.7679537391068
+   ],
+   "angle_deg": 106.36501555356128,
+   "force": 0.9781640953388685,
+   "prompt": "A small box with a yellow top sits on a table. The box is pushed and slides across the tabletop, then comes to rest. The camera is static and looks down at the table from above at an angle. Soft indoor lighting, realistic, high detail.",
+   "seed": 42,
+   "controlnet_weight": 1.0
+  },
+  {
+   "name": "clip_98_00009",
+   "split": "test_ood",
+   "image": "/media/raghav/HardDrive1/HITCH/runs/touch_eval_v1/cond/clip_98_00009.png",
+   "poke_uv": [
+    377.73314281214056,
+    248.07365189987905
+   ],
+   "angle_deg": 34.22933109300905,
+   "force": 0.44565188453700144,
+   "prompt": "A small box with a yellow top sits on a table. The box is pushed and slides across the tabletop, then comes to rest. The camera is static and looks down at the table from above at an angle. Soft indoor lighting, realistic, high detail.",
+   "seed": 42,
+   "controlnet_weight": 1.0
+  },
+  {
+   "name": "clip_98_00010",
+   "split": "test_ood",
+   "image": "/media/raghav/HardDrive1/HITCH/runs/touch_eval_v1/cond/clip_98_00010.png",
+   "poke_uv": [
+    269.85153719162787,
+    180.23345991766968
+   ],
+   "angle_deg": 329.376726785476,
+   "force": 0.11613413439689506,
+   "prompt": "A small box with a yellow top sits on a table. The box is pushed and slides across the tabletop, then comes to rest. The camera is static and looks down at the table from above at an angle. Soft indoor lighting, realistic, high detail.",
+   "seed": 42,
+   "controlnet_weight": 1.0
+  },
+  {
+   "name": "clip_98_00011",
+   "split": "test_ood",
+   "image": "/media/raghav/HardDrive1/HITCH/runs/touch_eval_v1/cond/clip_98_00011.png",
+   "poke_uv": [
+    349.0518837030791,
+    261.5054323205346
+   ],
+   "angle_deg": 95.90218900895562,
+   "force": 0.9998237967369151,
+   "prompt": "A small box with a yellow top sits on a table. The box is pushed and slides across the tabletop, then comes to rest. The camera is static and looks down at the table from above at an angle. Soft indoor lighting, realistic, high detail.",
+   "seed": 42,
+   "controlnet_weight": 1.0
+  },
+  {
+   "name": "clip_98_00012",
+   "split": "test_ood",
+   "image": "/media/raghav/HardDrive1/HITCH/runs/touch_eval_v1/cond/clip_98_00012.png",
+   "poke_uv": [
+    366.62615320841076,
+    185.27529645204427
+   ],
+   "angle_deg": 35.875530632285454,
+   "force": 0.8754991628491924,
+   "prompt": "A small box with a yellow top sits on a table. The box is pushed and slides across the tabletop, then comes to rest. The camera is static and looks down at the table from above at an angle. Soft indoor lighting, realistic, high detail.",
+   "seed": 42,
+   "controlnet_weight": 1.0
+  },
+  {
+   "name": "clip_98_00013",
+   "split": "test_ood",
+   "image": "/media/raghav/HardDrive1/HITCH/runs/touch_eval_v1/cond/clip_98_00013.png",
+   "poke_uv": [
+    404.66774343890347,
+    222.56009091580154
+   ],
+   "angle_deg": 117.14289650204645,
+   "force": 0.695998097890396,
+   "prompt": "A small box with a yellow top sits on a table. The box is pushed and slides across the tabletop, then comes to rest. The camera is static and looks down at the table from above at an angle. Soft indoor lighting, realistic, high detail.",
+   "seed": 42,
+   "controlnet_weight": 1.0
+  },
+  {
+   "name": "clip_98_00014",
+   "split": "test_ood",
+   "image": "/media/raghav/HardDrive1/HITCH/runs/touch_eval_v1/cond/clip_98_00014.png",
+   "poke_uv": [
+    216.46065136155852,
+    217.20340343880696
+   ],
+   "angle_deg": 304.7907591838954,
+   "force": 0.0,
+   "prompt": "A small box with a yellow top sits on a table. The box is pushed and slides across the tabletop, then comes to rest. The camera is static and looks down at the table from above at an angle. Soft indoor lighting, realistic, high detail.",
+   "seed": 42,
+   "controlnet_weight": 1.0
+  }
+ ]
+}
